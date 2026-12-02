@@ -36,6 +36,5 @@ fn main() {
             part2_increment = 1;
         }
     }
-
     println!("Part 2: {part2_total}");
 }
